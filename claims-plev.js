@@ -384,7 +384,7 @@ function getClaimInfo(cigarId, email) {
     };
 
     var xhr = new XMLHttpRequest();
-    //xhr.withCredentials = true;
+    xhr.withCredentials = true;
 
     xhr.addEventListener("readystatechange", function() {
       if (this.readyState === 4 && this.status === 200) {
@@ -455,7 +455,7 @@ function getClaimInfo(cigarId, email) {
   } else if (product[cigarIdRef] == "PLEV") {
 
     var xhr = new XMLHttpRequest();
-    //xhr.withCredentials = true;
+    xhr.withCredentials = false;
 
     xhr.addEventListener("readystatechange", function() {
       if(this.readyState === 4 && this.status === 200) {
